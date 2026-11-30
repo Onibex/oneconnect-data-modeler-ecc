@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZONBO_1001</OBJTYPE>
+     <VERB>ZCHANGED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>740</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>ZCHANGED</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZONBO_1001</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>ZCHANGED</VERB>
+     <DESCRIPT>ZCHANGED</DESCRIPT>
+     <SHORTTEXT>Change Material</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZONBO_1001</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PARENT>BUS1001006</PARENT>
+     <PROGNAME>ZONBO_1001</PROGNAME>
+     <EDITELEM>ZONBO_1001</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <EPRIATTRIB>MaterialDescription</EPRIATTRIB>
+     <APPLIC>M</APPLIC>
+     <CREA_REL>740</CREA_REL>
+     <CHAN_REL>740</CHAN_REL>
+     <VERSION>740</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>18</KEYLENGTH>
+     <MODELONLY>R</MODELONLY>
+     <REL_REL>740</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZONBO_1001</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>ZONBO_1001</NTEXT>
+     <STEXT>ZONBO_1001</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

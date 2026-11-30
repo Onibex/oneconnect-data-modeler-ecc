@@ -1,0 +1,48 @@
+# Allowlist for the `Secret scanning` job in .github/workflows/license.yml.
+#
+# THE RULE: one entry per finding, with a comment above it that says what it
+# is, why it is allowed and the date it was recorded. Never a wildcard, never a
+# whole path, never a rule id on its own. A blanket ignore makes the job green
+# while checking nothing.
+#
+# Format: one gitleaks fingerprint per line, without the commit,
+#
+#     <file path>:<rule id>:<line number>
+#
+# An entry without a commit holds in every commit where that line carries that
+# finding, so it also holds after the history is rewritten. Copy the file path,
+# rule id and line number from the job output (the values are printed redacted,
+# so the log is safe to copy from) and drop the commit sha in front of them. An
+# edit that moves the line makes the finding show up again under its new line
+# number: review it again and update the entry.
+#
+# WHEN A REAL FINDING APPEARS, the order is not negotiable:
+#
+#   1. ROTATE the credential. That is the only real remediation.
+#   2. THEN record the finding here, with the date it was rotated.
+#
+# Never the other way round: an entry added before rotation hides a live
+# credential and reads, to the next person, exactly like one that is safe.
+#
+# For a false positive (an identifier or an example that only looks like a
+# secret), say so in the comment above the entry and do not quote the value:
+# quoting it would make the comment a finding of its own.
+
+# ── Entries ──────────────────────────────────────────────────────────────────
+#
+# False positive. ABAP parameters named key and language, in third-party code (abapGit, MIT) listed in THIRD-PARTY-NOTICES.md; no secret.
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:37097
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65099
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65109
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65119
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65146
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65148
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65149
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65157
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65159
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65160
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65168
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65170
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65171
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65193
+abap/ZONIBEX_DL/src/zonre_abapgit_standalone.prog.abap:generic-api-key:65195

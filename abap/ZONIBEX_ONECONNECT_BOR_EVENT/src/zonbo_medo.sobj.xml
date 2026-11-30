@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <VERB>CHANGED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>740</CREA_REL>
+     <EDITORDER>0002</EDITORDER>
+     <EDITELEM>changed</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <VERB>CREATED</VERB>
+     <VERBTYPE>E</VERBTYPE>
+     <CREA_REL>740</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>created</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <VERB>MEASUREMENTDOCUMENT</VERB>
+     <VERBTYPE>K</VERBTYPE>
+     <CREA_REL>740</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>MeasurementDocument</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <REFSTRUCT>IMRG</REFSTRUCT>
+     <REFFIELD>MDOCM</REFFIELD>
+     <ELEMTYPE>E</ELEMTYPE>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTOL>
+    <SWOTOL>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <AREA>*ROOT</AREA>
+     <AREACLASS>04</AREACLASS>
+     <MAINENTRY>X</MAINENTRY>
+    </SWOTOL>
+   </SWOTOL>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CHANGED</VERB>
+     <DESCRIPT>Measu Doc Changed</DESCRIPT>
+     <SHORTTEXT>Measu Doc Changed</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>CREATED</VERB>
+     <DESCRIPT>Measu Doc Created</DESCRIPT>
+     <SHORTTEXT>Measurement Doc - Created</SHORTTEXT>
+    </SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZONBO_MEDO</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>MEASUREMENTDOCUMENT</VERB>
+     <DESCRIPT>Measurement document</DESCRIPT>
+     <SHORTTEXT>Measurement Document</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZONBO_MEDO</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PROGNAME>ZONBO_MEDO</PROGNAME>
+     <EDITELEM>ZONBO_MEDO</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <APPLIC>I</APPLIC>
+     <CREA_REL>740</CREA_REL>
+     <CHAN_REL>740</CHAN_REL>
+     <VERSION>740</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>20</KEYLENGTH>
+     <REL_REL>758</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZONBO_MEDO</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>Measurement Document</NTEXT>
+     <STEXT>Measurement Document</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

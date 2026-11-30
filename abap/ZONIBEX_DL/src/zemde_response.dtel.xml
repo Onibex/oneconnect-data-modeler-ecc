@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZEMDE_RESPONSE</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>EDI_SDATA</DOMNAME>
+    <HEADLEN>55</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Response message</DDTEXT>
+    <REPTEXT>Response Message</REPTEXT>
+    <SCRTEXT_S>Resp.Mess</SCRTEXT_S>
+    <SCRTEXT_M>Response Mess.</SCRTEXT_M>
+    <SCRTEXT_L>Response Message</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Datos de la aplicación</DDTEXT>
+     <REPTEXT>Dat.aplicación</REPTEXT>
+     <SCRTEXT_S>Dat.aplic.</SCRTEXT_S>
+     <SCRTEXT_M>Dat.aplicación</SCRTEXT_M>
+     <SCRTEXT_L>Datos aplicación</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

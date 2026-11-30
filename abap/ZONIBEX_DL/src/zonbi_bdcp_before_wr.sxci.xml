@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SXCI" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SXCI>
+    <IMPLEMENTATION_DATA>
+     <IMP_NAME>ZONBI_BDCP_BEFORE_WR</IMP_NAME>
+     <TEXT>Implementacion BDCP_BEFORE_WRITE</TEXT>
+     <IMP_CLASS>ZCL_IM_ONBI_BDCP_BEFORE_WR</IMP_CLASS>
+     <EXIT_NAME>BDCP_BEFORE_WRITE</EXIT_NAME>
+     <INTER_NAME>IF_EX_BDCP_BEFORE_WRITE</INTER_NAME>
+     <ACTIVE>X</ACTIVE>
+    </IMPLEMENTATION_DATA>
+    <FILTERS>
+     <item>
+      <FLT_VAL>ADRMAS</FLT_VAL>
+     </item>
+     <item>
+      <FLT_VAL>DEBMAS</FLT_VAL>
+     </item>
+     <item>
+      <FLT_VAL>DESADV</FLT_VAL>
+     </item>
+     <item>
+      <FLT_VAL>LOIPRO</FLT_VAL>
+     </item>
+     <item>
+      <FLT_VAL>MATMAS</FLT_VAL>
+     </item>
+     <item>
+      <FLT_VAL>SHPADV</FLT_VAL>
+     </item>
+    </FILTERS>
+   </SXCI>
+  </asx:values>
+ </asx:abap>
+</abapGit>

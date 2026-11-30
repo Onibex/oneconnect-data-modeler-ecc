@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP ECC.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com - see LICENSE.
+
+name: Bug
+description: The Data Modeler does not behave as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before pasting, delete business data and any customer, system, user or host names.
+        For a security vulnerability, close this form and read
+        [SECURITY.md](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/SECURITY.md).
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and actual result
+      description: Describe the failure, not the fix you imagine. The cause is often elsewhere.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      placeholder: |
+        1. Transaction or program ...
+        2. Entity involved, and the event that starts the sending ...
+        3. ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Entity modeling (ZONT_ONECM)
+        - Batch sending
+        - Real-time sending (BAdIs, BOR or class events)
+        - Business Transaction Events (ZONIBEX_BTE)
+        - Data lake (ZONIBEX_DL, ZONIBEX_BW)
+        - Parameters or logs
+        - Installation with abapGit
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: release
+    attributes:
+      label: SAP release
+      placeholder: e.g. SAP_BASIS 740 SP21, SAP_APPL 616
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log entries from SLG1 (object ZONI_OC) or the ST22 dump
+      description: Paste the log messages. For a dump, include the error analysis and where the program terminated.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version of this repository
+      placeholder: A release tag such as v1.0.0, or a commit SHA
+    validations:
+      required: false

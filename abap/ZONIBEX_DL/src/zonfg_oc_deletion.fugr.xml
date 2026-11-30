@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>One Connect Deletion</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>LZONFG_OC_DELETIONTOP</SOBJ_NAME>
+    <SOBJ_NAME>SAPLZONFG_OC_DELETION</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>ZONFM_ONEC_DEL_ANY</FUNCNAME>
+     <SHORT_TEXT>Send deletions from change documents to OneConnect</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>CHANGEDOCUMENT_HEADER</PARAMETER>
+       <DBFIELD>CDHDR</DBFIELD>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>OBJECTTYPE</PARAMETER>
+       <DBFIELD>SWOTOBJID-OBJTYPE</DBFIELD>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>OBJECTKEY</PARAMETER>
+       <DBFIELD>SWOTOBJID-OBJKEY</DBFIELD>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>OBJECTKEY</PARAMETER>
+       <DBFIELD>SWOTOBJID-OBJKEY</DBFIELD>
+      </RSEXP>
+     </EXPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>CHANGEDOCUMENT_POSITION</PARAMETER>
+       <DBSTRUCT>CDPOS</DBSTRUCT>
+      </RSTBL>
+     </TABLES>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NOT_FOUND</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>CHANGEDOCUMENT_HEADER</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Change document header</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJECTTYPE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object Type</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJECTKEY</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object key</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJECTKEY</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object key</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>CHANGEDOCUMENT_POSITION</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Change document items</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NOT_FOUND</PARAMETER>
+       <KIND>X</KIND>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>ZONFM_ONE_DELETE_GENERAL</FUNCNAME>
+     <REMOTE_CALL>R</REMOTE_CALL>
+     <SHORT_TEXT>Delete needed data</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>CHANGE_DOC_OBJECT</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>SWECDOBJ-CDOBJECTCL</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>OBJTYPE</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>SWECDOBJ-OBJTYPE</TYP>
+      </RSIMP>
+      <RSIMP>
+       <PARAMETER>OBJKEY</PARAMETER>
+       <OPTIONAL>X</OPTIONAL>
+       <TYP>SWEINSTCOU-OBJKEY</TYP>
+      </RSIMP>
+     </IMPORT>
+     <TABLES>
+      <RSTBL>
+       <PARAMETER>DELETION_TABLE</PARAMETER>
+       <TYP>CDPOS_TAB</TYP>
+      </RSTBL>
+     </TABLES>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>CHANGE_DOC_OBJECT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object class</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJTYPE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Type of Objects in Persistent Object References</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>OBJKEY</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object key</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>DELETION_TABLE</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Internal Table for cdpos</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,58 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP ECC.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com - see LICENSE.
+
+name: Documentation
+description: Something in a page is wrong, missing or hard to follow.
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **A documentation error is a bug, and we handle it as one.** A page that misleads
+        costs more than a missing page, because the reader acts on it.
+
+  - type: input
+    id: page
+    attributes:
+      label: Which page
+      description: The file path of the page, or its web address.
+      placeholder: docs/en/04-reference/05-zonibex-dl.md
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - Spanish
+        - Both
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem
+      options:
+        - It says something untrue
+        - Something I needed is not there
+        - I could not follow it
+        - It exists, but I could not find it
+        - The English and Spanish pages do not match
+        - It contradicts another page
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: What went wrong
+      description: Tell us the task you had in mind. Sometimes the answer is a better page, not a reworded sentence.
+    validations:
+      required: true

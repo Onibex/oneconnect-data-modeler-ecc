@@ -1,0 +1,71 @@
+# Onibex OneConnect Data Modeler for SAP ECC
+
+> ABAP source code (five abapGit packages) and bilingual documentation of the Onibex OneConnect Data Modeler, a visual, low-code tool installed directly inside your SAP ECC system to model data products and send them to OneConnect in real time or in batches. Requires SAP NetWeaver 7.40 SP08 or higher.
+
+## Start here
+
+- [README](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/README.md): contents of the repository, requirements, quick start, FAQ.
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/01-overview/README.md): what the Data Modeler does and how its packages relate.
+- [Importing the packages with abapGit](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/02-installation/01-import-with-abapgit.md): prerequisites and import order.
+- [Changelog](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/CHANGELOG.md): what each release adds.
+
+## Documentation (English)
+
+- [Documentation index](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/README.md)
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/01-overview/README.md): what the Data Modeler does and how its packages relate.
+- [Installation](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/02-installation/README.md): prerequisites and import order with abapGit.
+- [Steps after the import](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/02-installation/02-post-installation.md): RFC destination, parameters, number ranges, logs, events and roles.
+- [User manuals](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/03-user-manuals/README.md): index of the manuals published in Onibex/oneconnect-docs.
+- [Reference](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/04-reference/README.md): one page per package.
+- [Object list](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/en/04-reference/06-object-list/README.md): the objects the Data Modeler uses, by package.
+
+## Documentación (español)
+
+- [Índice de la documentación](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/README.md)
+- [Visión general](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/01-overview/README.md): qué hace el Data Modeler y cómo se relacionan sus paquetes.
+- [Instalación](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/02-installation/README.md): requisitos previos y orden de importación con abapGit.
+- [Pasos posteriores a la importación](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/02-installation/02-post-installation.md): destino RFC, parámetros, rangos de números, logs, eventos y roles.
+- [Manuales de usuario](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/03-user-manuals/README.md): índice de los manuales publicados en Onibex/oneconnect-docs.
+- [Referencia](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/04-reference/README.md): una página por paquete.
+- [Lista de objetos](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/docs/es/04-reference/06-object-list/README.md): los objetos que usa el Data Modeler, por paquete.
+
+## Source code
+
+Import in this order.
+
+- [abap/ZONIBEX_ONECONNECT/](https://github.com/Onibex/oneconnect-data-modeler-ecc/tree/main/abap/ZONIBEX_ONECONNECT): core modeling, sending and logging.
+- [abap/ZONIBEX_ONECONNECT_BOR_EVENT/](https://github.com/Onibex/oneconnect-data-modeler-ecc/tree/main/abap/ZONIBEX_ONECONNECT_BOR_EVENT): business object (BOR) event triggers.
+- [abap/ZONIBEX_BTE/](https://github.com/Onibex/oneconnect-data-modeler-ecc/tree/main/abap/ZONIBEX_BTE): business transaction event triggers for Financial Accounting.
+- [abap/ZONIBEX_DL/](https://github.com/Onibex/oneconnect-data-modeler-ecc/tree/main/abap/ZONIBEX_DL): sending by configured tables, field aliases and customizing.
+- [abap/ZONIBEX_BW/](https://github.com/Onibex/oneconnect-data-modeler-ecc/tree/main/abap/ZONIBEX_BW): classes that support the sending of BW extractor data; needs objects of ZONIBEX_DL.
+
+## Repository
+
+- [Onibex/oneconnect-data-modeler-ecc](https://github.com/Onibex/oneconnect-data-modeler-ecc)
+- [Contributing](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/SECURITY.md) · [Support](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/SUPPORT.md)
+
+## Licensing
+
+Source-available, not open source. A commercial license is required for production or other commercial use.
+
+- [LICENSE](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/LICENSE): PolyForm Strict License 1.0.0 or PolyForm Free Trial License 1.0.0, at your option.
+- [COMMERCIAL-LICENSE.md](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/COMMERCIAL-LICENSE.md): how to license production use.
+- [NOTICE](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/NOTICE): copyright, third-party and trademark notices.
+- [THIRD-PARTY-NOTICES.md](https://github.com/Onibex/oneconnect-data-modeler-ecc/blob/main/THIRD-PARTY-NOTICES.md): the third-party code included, and the terms of each piece.
+
+Copyright (c) 2026 Onibex, LLC. All rights reserved.
+
+SAP, SAP NetWeaver and ABAP are trademarks of SAP SE or an SAP affiliate company in Germany and other countries. Onibex is an independent company and is not endorsed by, sponsored by, or affiliated with SAP SE.
+
+## Related
+
+- [Onibex/oneconnect-docs](https://github.com/Onibex/oneconnect-docs): the OneConnect documentation hub, with the Data Modeler manuals.
+- [Onibex Help Center](https://help.onibex.com/portal/en/kb): articles and support for Onibex products.
+- [Onibex/agentic-semantic-knowledge-ask](https://github.com/Onibex/agentic-semantic-knowledge-ask): Onibex ASK, plain-language questions over enterprise data.
+- [Onibex/ecommerce-docs](https://github.com/Onibex/ecommerce-docs): documentation of Onibex eCommerce 360°.
+
+## Contact
+
+- Licensing and production use: contact@onibex.com
+- Support: support@onibex.com
+- Website: https://onibex.com/
